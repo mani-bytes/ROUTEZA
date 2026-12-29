@@ -3,18 +3,22 @@
 // Resilient networking with Vite proxy & direct host fallbacks
 // ==========================================================
 
-const BASE_URL = (import.meta.env.VITE_API_BASE_URL || '/api').trim();
+const BASE_URL = (import.meta.env.VITE_API_BASE_URL || '/api').trim().replace(/\/+$/, '');
 const DIRECT_BACKEND_URLS = ['http://127.0.0.1:8000', 'http://localhost:8000'];
 
 /**
- * Robust fetch wrapper that tries the configured BASE_URL first (Vite proxy /api)
- * and seamlessly falls back to direct backend ports if proxying is inactive.
+ * Robust fetch wrapper that tries the configured BASE_URL first (Vite proxy /api or deployed backend)
+ * and only falls back to localhost direct ports when running locally.
  */
 async function resilientFetch(endpoint, options = {}) {
-  const urlsToTry = [
-    `${BASE_URL}${endpoint.startsWith('/') ? endpoint : `/${endpoint}`}`,
-    ...DIRECT_BACKEND_URLS.map(u => `${u}${endpoint.startsWith('/') ? endpoint : `/${endpoint}`}`)
-  ];
+  const isLocalHost =
+    typeof window !== 'undefined' &&
+    ['localhost', '127.0.0.1'].includes(window.location.hostname);
+
+  const normalized = endpoint.startsWith('/') ? endpoint : `/${endpoint}`;
+  const urlsToTry = isLocalHost
+    ? [`${BASE_URL}${normalized}`, ...DIRECT_BACKEND_URLS.map(u => `${u}${normalized}`)]
+    : [`${BASE_URL}${normalized}`];
 
   let lastError = null;
 
@@ -125,7 +129,16 @@ export async function recommendRoute({ from, to, date, time, preference }) {
       body: JSON.stringify(payload),
     });
 
-    const data = await res.json();
+    const rawText = await res.text();
+    let data = {};
+    try {
+      data = rawText ? JSON.parse(rawText) : {};
+    } catch {
+      throw new Error(
+        `Backend API returned non-JSON response (HTTP ${res.status}). ` +
+        `Please check that VITE_API_BASE_URL is set to your live Render backend URL.`
+      );
+    }
     if (!res.ok) {
       throw new Error(data.detail || 'Route recommendation failed.');
     }
