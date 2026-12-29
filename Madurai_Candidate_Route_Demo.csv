@@ -1,0 +1,7 @@
+rank,travel_time_min,fare,waiting_time_min,transfers,in_vehicle_distance_km,route_ids,candidate_id,from_location,to_location,preference,path,walking_distance_km,score,scoring_mode
+1,95.0,,,0,46.12,TNSTC-USI-01,CAND-01,Madurai,Usilampatti,Fastest,Madurai → Usilampatti,,1.0,Fastest
+1,95.0,,,0,46.12,TNSTC-USI-01,CAND-01,Madurai,Usilampatti,Balanced,Madurai → Usilampatti,,1.0,Balanced
+1,95.0,,,0,46.12,TNSTC-USI-01,CAND-01,Madurai,Usilampatti,Fewest Transfers,Madurai → Usilampatti,,1.0,Fewest Transfers
+1,177.0,,,1,85.86,TNSTC-USI-01 | TNSTC-USI-04,CAND-01,Madurai,Thirumangalam,Fastest,Madurai → Usilampatti → Thirumangalam,,1.0,Fastest
+1,177.0,,,1,85.86,TNSTC-USI-01 | TNSTC-USI-04,CAND-01,Madurai,Thirumangalam,Balanced,Madurai → Usilampatti → Thirumangalam,,1.0,Balanced
+1,177.0,,,1,85.86,TNSTC-USI-01 | TNSTC-USI-04,CAND-01,Madurai,Thirumangalam,Fewest Transfers,Madurai → Usilampatti → Thirumangalam,,1.0,Fewest Transfers

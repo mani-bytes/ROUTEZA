@@ -1,0 +1,2 @@
+rank,travel_time_min,fare,waiting_time_min,transfers,in_vehicle_distance_km,route_ids,candidate_id,from_location,to_location,preference,path,walking_distance_km,score,scoring_mode
+1,177.0,,,1,85.86,TNSTC-USI-01 | TNSTC-USI-04,CAND-01,Madurai,Thirumangalam,Balanced,Madurai → Usilampatti → Thirumangalam,,1.0,Balanced

@@ -1,0 +1,170 @@
+﻿stop_id,stop_name,latitude,longitude,osm_id,osm_type,highway,public_transport,source,source_tags
+osm_node_4433007350,,9.67306,77.9669513,4433007350,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_5493036823,சோலைபட்டி,9.7401469,77.8761736,5493036823,node,bus_stop,,OpenStreetMap,highway=bus_stop
+osm_node_13588886456,Sivarakottai Bus Stop,9.7408914,77.9820103,13588886456,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12965833738,,9.7531407,77.9775399,12965833738,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12965833737,,9.7534315,77.9778014,12965833737,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4729268296,,9.7904268,77.9453538,4729268296,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4729271994,,9.793895,77.9503526,4729271994,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4729271995,,9.7939324,77.950302,4729271995,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12069133741,,9.7972556,78.0941266,12069133741,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12114296243,,9.8322836,78.1025222,12114296243,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12070877951,,9.8409715,78.1051773,12070877951,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709291,Austinpatti,9.8687654,78.0249223,9919709291,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709290,Austinpatti,9.8695014,78.024845,9919709290,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709289,Thoppur,9.8731361,78.0272203,9919709289,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709288,Thoppur,9.87357,78.0270711,9919709288,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709284,Harveypatti,9.8804733,78.0618847,9919709284,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709282,Thirupparankundram Poonga,9.8806629,78.0659363,9919709282,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709285,Thirunagar 1st Stop,9.8806725,78.0583846,9919709285,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709283,Harveypatti,9.8807416,78.0618966,9919709283,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_761227198,Thirunagar 1st Stop,9.8808228,78.0584953,761227198,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709281,Thirupparankundram Poonga,9.8808376,78.0657409,9919709281,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709286,Thirunagar 2nd Stop,9.8810056,78.0555716,9919709286,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_763658983,Thirunagar 2nd Stop,9.8811421,78.0556382,763658983,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709287,Thirunagar 3rd Stop,9.8821539,78.052593,9919709287,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_763658967,Thirunagar 3rd Stop,9.8823234,78.0526299,763658967,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709280,Thirupparankundram,9.8827844,78.0712812,9919709280,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709279,Thirupparankundram,9.882859,78.0711131,9919709279,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_763658458,Thirunagar 8th Stop,9.8838452,78.0589533,763658458,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_763658949,Thirunagar 4th Stop,9.8846062,78.052956,763658949,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709278,Sannithi / TCE,9.8846797,78.0727289,9919709278,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_5929286367,Sannithi / TCE,9.88482,78.0727698,5929286367,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_3206679262,Thirunagar 7th Stop,9.8853739,78.0591351,3206679262,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_763658510,Thirunagar 6th Stop,9.8858534,78.0561854,763658510,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_763658931,Thirunagar 5th Stop,9.8862445,78.0531491,763658931,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_13447808745,MMC Colony Bus Stop,9.8928193,78.116986,13447808745,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709274,Moolakarai,9.8933576,78.0783505,9919709274,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709275,Moolakarai,9.8936319,78.0786762,9919709275,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709277,Pasumalai,9.8942722,78.0823552,9919709277,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709276,Pasumalai,9.8944681,78.0821892,9919709276,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12069065531,Padma Theatre Bus Stop,9.8956052,78.1179727,12069065531,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709272,Pykara,9.8978756,78.0891711,9919709272,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709273,Pykara,9.8979481,78.0895466,9919709273,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709270,Alagappan Nagar,9.8996453,78.0926904,9919709270,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709269,Alagappan Nagar,9.9005134,78.0935628,9919709269,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709268,Pazhanganatham,9.9026959,78.0962801,9919709268,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709267,Pazhanganatham,9.9035412,78.0969253,9919709267,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_519011166,Anupanadi Bus Stop,9.9038848,78.1448523,519011166,node,bus_stop,,OpenStreetMap,highway=bus_stop
+osm_node_12069065530,,9.904301,78.1215335,12069065530,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4603529989,,9.9061681,78.1456459,4603529989,node,bus_stop,,OpenStreetMap,highway=bus_stop
+osm_node_9919709292,Andalpuram,9.906333,78.099239,9919709292,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709293,Andalpuram,9.9064058,78.0994637,9919709293,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709265,Vasantha Nagar,9.9065806,78.0983644,9919709265,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709266,Vasantha Nagar,9.9066565,78.0986007,9919709266,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_13612853744,,9.9089867,78.1465185,13612853744,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_4603530089,,9.9090166,78.1463924,4603530089,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_9919709295,Madurai Kalloori,9.909195,78.1091033,9919709295,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709294,Madurai Kalloori,9.9093287,78.1090741,9919709294,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_13612853973,,9.9109108,78.1204411,13612853973,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_4603530690,,9.9115122,78.1496992,4603530690,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_13612853987,,9.9115481,78.1205331,13612853987,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_11986629798,,9.9116655,78.1193783,11986629798,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4881499075,,9.9118025,78.1484914,4881499075,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_11941925039,,9.9120037,78.1475516,11941925039,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_11941948473,,9.91203,78.1467403,11941948473,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_13612853748,,9.9121062,78.1464402,13612853748,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_13612853693,,9.9123204,78.1126837,13612853693,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_13612853826,,9.912423,78.1463592,13612853826,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_9919709263,PRC,9.9137665,78.0956514,9919709263,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_13612853604,,9.9139593,78.1436104,13612853604,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_9919709264,PRC,9.9141373,78.0958293,9919709264,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_13612853899,,9.9146883,78.1250001,13612853899,node,,platform,OpenStreetMap,public_transport=platform
+osm_way_1080007227,,9.9154792,78.1111786,1080007227,way,,platform,OpenStreetMap,public_transport=platform
+osm_way_1080007226,,9.9155885,78.1111843,1080007226,way,,platform,OpenStreetMap,public_transport=platform
+osm_way_1080007225,,9.9160514,78.1111079,1080007225,way,,platform,OpenStreetMap,public_transport=platform
+osm_way_1080007224,,9.9161515,78.1111097,1080007224,way,,platform,OpenStreetMap,public_transport=platform
+osm_node_13612854050,,9.9166794,78.1352082,13612854050,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_13612853818,,9.9168044,78.1338279,13612853818,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_13612854078,,9.9172705,78.1319409,13612854078,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_13612853702,,9.9175381,78.1248376,13612853702,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_9919709261,Ram Nagar Bus stop,9.9179728,78.0940027,9919709261,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709262,Ram Nagar,9.9185243,78.0941146,9919709262,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_way_1484716304,Sona Store,9.9185872,78.148791,1484716304,way,,platform,OpenStreetMap,public_transport=platform
+osm_node_13612853944,Sona Store,9.9186001,78.148616,13612853944,node,,platform,OpenStreetMap,public_transport=platform
+osm_way_1484099756,மதுரை சந்திப்பு பேருந்து நிறுத்தம்,9.9192592,78.1114311,1484099756,way,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709257,Ponmeni Bus stop,9.9221147,78.0936305,9919709257,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4881626928,Nelpettai Bus Stop,9.922116,78.124365,4881626928,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4881626929,Nelpettai Bus Stop,9.9222311,78.1250014,4881626929,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709258,Ponmeni Bus stop,9.9222547,78.094006,9919709258,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709260,SS Colony,9.9232871,78.0941639,9919709260,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12176153643,,9.9238654,78.1138467,12176153643,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12192312648,சிம்மக்கல் பஸ் ஸ்டாப்,9.9242815,78.1210165,12192312648,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709259,SS Colony,9.9244891,78.0941536,9919709259,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_way_1153458556,Anna Bus Stand,9.9247607,78.1385801,1153458556,way,bus_stop,station,OpenStreetMap,highway=bus_stop
+osm_node_4688144790,,9.9249211,78.1210878,4688144790,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709255,Chockalinga Nagar,9.9261503,78.0947375,9919709255,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709256,Chockalinga Nagar,9.9262678,78.0945446,9919709256,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501314,Kalavasal,9.9294825,78.0955967,9793501314,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501315,Kalavasal,9.9295431,78.0952095,9793501315,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4688178891,Kalavasal,9.930446,78.0960922,4688178891,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501311,Kalavasal,9.9307756,78.0948731,9793501311,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501313,Kalavasal,9.930812,78.0957378,9793501313,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501312,Kalavasal,9.9311281,78.0947869,9793501312,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12662600878,Tamukkam Bus Stop,9.931209,78.1325214,12662600878,node,bus_stop,,OpenStreetMap,highway=bus_stop
+osm_node_12662600877,Tamukkam Bus Stop,9.9314095,78.132338,12662600877,node,bus_stop,,OpenStreetMap,highway=bus_stop
+osm_node_9793501309,P.P. Chavadi,9.9323812,78.0930622,9793501309,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501310,P.P. Chavadi,9.9326856,78.0929879,9793501310,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501307,Mudakkusalai,9.9339492,78.0905834,9793501307,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501308,Mudakkusalai,9.934192,78.0906467,9793501308,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501298,Jeyaraj Nadar Palli,9.9343531,78.0478643,9793501298,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501300,Nagamalai Pudukottai,9.9344124,78.0517387,9793501300,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501297,Jeyaraj Nadar Palli,9.9345621,78.0478348,9793501297,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501299,Nagamalai Pudukottai,9.9346331,78.0520089,9793501299,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_11335412770,,9.9348878,78.1034467,11335412770,node,bus_stop,,OpenStreetMap,highway=bus_stop
+osm_node_9793501296,SVN Kalloori,9.9349034,78.0444523,9793501296,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501295,SVN Kalloori,9.9351066,78.0444891,9793501295,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501306,Virattipathu,9.9351971,78.0776637,9793501306,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501305,Virattipathu,9.9355033,78.0773554,9793501305,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_6943969190,Thallakulam Bus Stop,9.9359233,78.1347001,6943969190,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12550799822,மாவு மில் பேருந்து நிறுத்தம்,9.9359434,78.0386548,12550799822,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709254,Guru Thiraiarangam,9.9360886,78.0974535,9919709254,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12550809338,,9.9361412,78.0386995,12550809338,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709253,Guru Thiraiarangam,9.936282,78.0971902,9919709253,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_13235956432,Guru Theatre Bus Stop,9.9365239,78.0977802,13235956432,node,bus_stop,,OpenStreetMap,highway=bus_stop
+osm_node_9793501304,Vattatchiyar Aluvalagam,9.9365946,78.0749594,9793501304,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501303,Vattatchiyar Aluvalagam,9.9367333,78.0748858,9793501303,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709251,Guru Thiraiarangam,9.9370962,78.0978544,9919709251,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9919709252,Guru Thiraiarangam,9.9373018,78.0976258,9919709252,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501302,Achampathu,9.938392,78.0671821,9793501302,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9793501301,Achampathu,9.9384847,78.0671872,9793501301,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4543308088,,9.9487913,78.1619958,4543308088,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4543308489,,9.9518159,78.1718757,4543308489,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4543308323,,9.9522986,78.1748619,4543308323,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4690277992,,9.9527152,78.1192982,4690277992,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_5195230721,,9.9542287,78.1504848,5195230721,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4742408824,,9.954695,78.1156817,4742408824,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4690318791,,9.9549307,78.1192316,4690318791,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_5195230522,,9.9567389,78.1530315,5195230522,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4690277991,,9.9577092,78.1192496,4690277991,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4690308790,,9.9597733,78.119115,4690308790,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4690277990,,9.9625667,78.1188217,4690277990,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4688184591,,9.9671112,78.1365276,4688184591,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4688178890,,9.9673738,78.1267155,4688178890,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4688184592,,9.9709917,78.1188001,4688184592,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4690323989,,9.973017,78.1397358,4690323989,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_7510315826,,9.9730664,78.139532,7510315826,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4688161590,,9.9735818,77.7348619,4688161590,node,bus_stop,,OpenStreetMap,highway=bus_stop
+osm_node_4688193190,,9.9736675,78.1270053,4688193190,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_5195230521,,9.9770989,78.1692269,5195230521,node,bus_stop,,OpenStreetMap,highway=bus_stop
+osm_node_12402095448,Samayanallur busstop,9.9783956,78.0354567,12402095448,node,bus_stop,bus_stop,OpenStreetMap,highway=bus_stop
+osm_node_4690318790,,9.9935233,78.1467821,4690318790,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12037584765,,10.0034667,78.1501207,12037584765,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12037584766,,10.0038967,78.1502456,12037584766,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12037584578,,10.0093837,78.1511339,12037584578,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12037584577,,10.0100118,78.1511191,12037584577,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_8999986587,RMS Bus stop,10.0102707,77.9705508,8999986587,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12037584484,,10.020613,78.1560855,12037584484,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12037584483,,10.0215977,78.1560018,12037584483,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_9019305472,,10.0223107,77.9660648,9019305472,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_9019320089,,10.0226082,77.9661025,9019320089,node,,platform,OpenStreetMap,public_transport=platform
+osm_node_9052554519,,10.0302667,78.334574,9052554519,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12037584316,,10.0312272,78.1543332,12037584316,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12037584317,,10.0315457,78.1546734,12037584317,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12037584086,,10.0396908,78.1623947,12037584086,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12037583875,,10.0573723,78.1679165,12037583875,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12037583874,,10.0579259,78.1682898,12037583874,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4690279293,,10.0648232,78.2569466,4690279293,node,bus_stop,,OpenStreetMap,highway=bus_stop
+osm_node_12037583999,,10.0768922,78.1736805,12037583999,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_12037583998,,10.0774954,78.1735387,12037583998,node,bus_stop,platform,OpenStreetMap,highway=bus_stop; public_transport=platform
+osm_node_4690323889,,10.0788083,78.264485,4690323889,node,bus_stop,,OpenStreetMap,highway=bus_stop

@@ -1,0 +1,27 @@
+route_id,operator,origin,destination,route_description,intermediate_stops,departure_time,source
+TNSTC-PER-01,TNSTC,Batlagundu,Dindigul,Batlagundu–Dindigul,,,Periyakulam Municipality
+TNSTC-PER-02,TNSTC,Theni,Bodinayakanur,Theni–Chinnamanoor–Bodinayakanur,Chinnamanoor,,Periyakulam Municipality
+TNSTC-PER-03,TNSTC,Theni,Cumbum,Theni–Chinnamanoor–Cumbum,Chinnamanoor,,Periyakulam Municipality
+TNSTC-PER-04,TNSTC,Batlagundu,Madurai,Batlagundu–Nilakottai–Madurai,Nilakottai,,Periyakulam Municipality
+TNSTC-PER-05,TNSTC,Batlagundu,Kodaikanal,Batlagundu–Kodaikanal,,,Periyakulam Municipality
+TNSTC-PER-06,TNSTC,Batlagundu,Poombarai,Batlagundu–Kodaikanal–Poombarai,Kodaikanal,,Periyakulam Municipality
+TNSTC-MEL-01,TNSTC,Madurai,Trichy,Madurai–Trichy,,,Melur Municipality
+TNSTC-MEL-02,TNSTC,Madurai,Thanjavur,Madurai–Tanjore,,,Melur Municipality
+TNSTC-MEL-03,TNSTC,Madurai,Karaikudi,Madurai–Karaikudi,,,Melur Municipality
+TNSTC-MEL-04,TNSTC,Madurai,Sivaganga,Madurai–Sivaganga,,,Melur Municipality
+TNSTC-USI-01,TNSTC,Madurai,Usilampatti,Madurai–Usilampatti,,,Usilampatti Municipality
+TNSTC-USI-02,TNSTC,Usilampatti,Batlagundu,Usilampatti town service,Batlagundu,,Usilampatti Municipality
+TNSTC-USI-03,TNSTC,Usilampatti,Ezhumalai,Usilampatti town service,Ezhumalai,,Usilampatti Municipality
+TNSTC-USI-04,TNSTC,Usilampatti,Thirumangalam,Usilampatti town service,Thirumangalam,,Usilampatti Municipality
+TNSTC-USI-05,TNSTC,Usilampatti,Thodappanaickanur,Usilampatti town service,Thodappanaickanur,,Usilampatti Municipality
+TNSTC-PAL-01,TNSTC,Palladam,Madurai,Palladam–Madurai,Dharapuram; Oddanchatram; Sempatti,,Palladam Municipality
+TNSTC-PAL-02,TNSTC,Palladam,Sivakasi,Palladam–Sivakasi,Dharapuram; Oddanchatram; Sempatti; Madurai,08:30; 12:45; 13:20; 14:15; 17:20; 20:30; 22:15,Palladam Municipality
+TNSTC-PAL-03,TNSTC,Palladam,Rajapalayam,Palladam–Rajapalayam,Dharapuram; Oddanchatram; Sempatti; Madurai,14:40; 17:45,Palladam Municipality
+TNSTC-PAL-04,TNSTC,Palladam,Sengottai,Palladam–Sengottai,Dharapuram; Oddanchatram; Sempatti; Madurai; Rajapalayam,09:30; 21:20; 21:45,Palladam Municipality
+TNSTC-PAL-05,TNSTC,Palladam,Tuticorin,Palladam–Tuticorin,Dharapuram; Oddanchatram; Sempatti; Madurai,22:40,Palladam Municipality
+TNSTC-KOD-01,TNSTC,Batlagundu,Kodaikanal,Batlagundu–Oothu–Perumal Malai–Kodaikanal,Oothu; Perumal Malai,,Kodaikanal Municipality
+TNSTC-KOD-02,TNSTC,Palani,Kodaikanal,Palani–Perumal Malai–Kodaikanal,Perumal Malai,,Kodaikanal Municipality
+TNSTC-PER-07,TNSTC,Madurai,Periyakulam,Madurai–Batlagundu–Periyakulam,Batlagundu,,Periyakulam Municipality
+TNSTC-PER-08,TNSTC,Dindigul,Periyakulam,Dindigul–Batlagundu–Periyakulam,Batlagundu,,Periyakulam Municipality
+TNSTC-PER-09,TNSTC,Theni,Periyakulam,Theni–Periyakulam,,,Periyakulam Municipality
+TNSTC-PER-10,TNSTC,Periyakulam,Palani,Periyakulam–Palani,,,Periyakulam Municipality

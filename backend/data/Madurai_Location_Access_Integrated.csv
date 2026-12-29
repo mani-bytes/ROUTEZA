@@ -1,0 +1,611 @@
+location_id,location_name,location_type,rural_urban,latitude,longitude,nearest_1_stop_id,nearest_1_stop_name,nearest_1_distance_km,bus_stop_within_1km,bus_stop_within_2km,bus_stop_within_5km,bus_stop_accessibility_status,access_status_source
+L0001,Surappatti,VILLAGE,Rural,10.292145728378255,78.38597980976465,osm_node_4690323889,,27.194,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0002,Pottapatti,VILLAGE,Rural,10.280842157221436,78.363422643691,osm_node_4690323889,,24.939,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0003,Tondilingapuram,VILLAGE,Rural,10.262416565287143,78.3554070637937,osm_node_4690323889,,22.712,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0004,Pallapatti,VILLAGE,Rural,10.256652026695818,78.3856893361388,osm_node_4690323889,,23.813,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0005,Silambakkonepatti,VILLAGE,Rural,10.261740600096063,78.40945332778946,osm_node_4690323889,,25.797,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0006,Kottampatti,VILLAGE,Rural,10.226197882850547,78.38463705112174,osm_node_4690323889,,21.013,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0007,Valaichcherippatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0008,Chokkampatti,VILLAGE,Rural,10.238904957114007,78.34951988951485,osm_node_4690323889,,20.088,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0009,Manappachcheri,VILLAGE,Rural,10.222885956584111,78.33714025136594,osm_node_4690323889,,17.886,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0010,Tarkakudi,VILLAGE,Rural,10.21473899283595,78.35858111160577,osm_node_4690323889,,18.29,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0011,Pandangudi,VILLAGE,Rural,10.201740126115531,78.38055708702683,osm_node_4690323889,,18.662,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0012,Chokkalingapuram,VILLAGE,Rural,10.197853033551812,78.397491275276,osm_node_4690323889,,19.677,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0013,Ayanpandangudi,VILLAGE,Rural,10.210358416506004,78.37814788205444,osm_node_4690323889,,19.203,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0014,Ayyapatti,VILLAGE,Rural,10.187146840178496,78.36471366219234,osm_node_4690323889,,16.294,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0015,Kunnarampatti,VILLAGE,Rural,10.199045397956596,78.332752652252,osm_node_4690323889,,15.316,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0016,Sekkipatti,VILLAGE,Rural,10.190198655229352,78.30017525377406,osm_node_4690323889,,12.988,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0017,Kesampatti,VILLAGE,Rural,10.135730423986915,78.28908409615497,osm_node_4690323889,,6.878,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0018,Kambur,VILLAGE,Rural,10.158479618219978,78.32254670968535,osm_node_4690323889,,10.903,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0019,Tiruchchunai,VILLAGE,Rural,10.156185679237302,78.34932438269473,osm_node_4690323889,,12.66,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0020,Karungalakudi,VILLAGE,Rural,10.160958558026165,78.3769086083825,osm_node_9052554519,,15.253,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0021,Sukkampatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0022,Vanjinagaram,VILLAGE,Rural,10.136214751503912,78.36372055495289,osm_node_9052554519,,12.205,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0023,Kachirayanpatti,VILLAGE,Rural,10.117910359902028,78.34548578816774,osm_node_9052554519,,9.818,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0024,Pattur,VILLAGE,Rural,10.1283316239425,78.30753989068162,osm_node_4690323889,,7.248,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0025,Melavalavu,VILLAGE,Rural,10.106084553048596,78.31191121791662,osm_node_4690323889,,6.013,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0026,Budamangalam,VILLAGE,Rural,10.108039721244449,78.38005752849638,osm_node_9052554519,,9.979,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0027,Kodukkampatti,VILLAGE,Rural,10.117278364563145,78.40882416002397,osm_node_9052554519,,12.637,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0028,Kongampatti,VILLAGE,Rural,10.110408529662562,78.44020336940392,osm_node_9052554519,,14.6,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0029,Semminipatti,VILLAGE,Rural,10.11353281128665,78.46265818984817,osm_node_9052554519,,16.804,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0030,Malampatti,VILLAGE,Rural,10.0793188141949,78.43258059069083,osm_node_9052554519,,12.037,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0031,Attappatti,VILLAGE,Rural,10.082793941546228,78.38957346293157,osm_node_9052554519,,8.389,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0032,Thumbaipatti,VILLAGE,Rural,10.08077934606337,78.35754013803415,osm_node_9052554519,,6.154,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0033,Sennagarampatti,VILLAGE,Rural,10.07820306731618,78.32433217874524,osm_node_9052554519,,5.447,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0034,Ettimangalam,VILLAGE,Rural,10.065701378218709,78.31306754131796,osm_node_9052554519,,4.59,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0035,Kavathayampatti,VILLAGE,Rural,10.078217453670597,78.30309819046593,osm_node_4690323889,,4.228,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0036,Pulipattii,VILLAGE,Rural,10.090892211799552,78.29048416448077,osm_node_4690323889,,3.148,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0037,Kidaripatti,VILLAGE,Rural,10.06696306839098,78.25107780431578,osm_node_4690279293,,0.685,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0038,Ayuthapatti,VILLAGE,Rural,10.07138735493055,78.22296351903717,osm_node_4690279293,,3.791,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0039,A.Valayapatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0040,Pudusukkampatti,VILLAGE,Rural,10.054421591263434,78.32767226081529,osm_node_9052554519,,2.79,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0041,Navinipatti,VILLAGE,Rural,10.037974288553434,78.36030383391831,osm_node_9052554519,,2.945,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0042,Keelaiyur,VILLAGE,Rural,10.04914228188133,78.3808522243736,osm_node_9052554519,,5.485,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0043,Keelavalavu,VILLAGE,Rural,10.063277395132168,78.41661442878424,osm_node_9052554519,,9.704,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0044,Saruguvalayapatti,VILLAGE,Rural,10.042275132805646,78.41674463041593,osm_node_9052554519,,9.096,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0045,Thanaiyamangalam,VILLAGE,Rural,10.023799767543942,78.4001175331176,osm_node_9052554519,,7.213,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0046,Sathamangalam,VILLAGE,Rural,10.021714379846312,78.38233291914254,osm_node_9052554519,,5.315,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0047,Surakkundu,VILLAGE,Rural,10.032700768688226,78.31525761542984,osm_node_9052554519,,2.132,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0048,Kallampatti,VILLAGE,Rural,10.03163420950545,78.29629828489642,osm_node_9052554519,,4.194,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0049,Arittapatti,VILLAGE,Rural,10.03776917829472,78.28030607940832,osm_node_4690279293,,3.949,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0050,Kalikulam,VILLAGE,Rural,10.0052947410282,78.23778912802084,osm_node_4690279293,,6.944,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0051,Chadurmadangan,VILLAGE,Rural,9.996917867834082,78.23480722702497,osm_node_5195230521,,7.512,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0052,Uduppakkulam,VILLAGE,Rural,9.991846182066144,78.23553873651323,osm_node_5195230521,,7.445,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0053,Narasingampatti,VILLAGE,Rural,9.99557748183602,78.26251036580477,osm_node_4690279293,,7.724,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0054,Therkutheru,VILLAGE,Rural,9.99661683071729,78.29500674851644,osm_node_9052554519,,5.725,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0055,Padinettankudi,VILLAGE,Rural,9.991252061376857,78.3260652109011,osm_node_9052554519,,4.437,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0056,Attukulam,VILLAGE,Rural,10.00308111013887,78.35819010645552,osm_node_9052554519,,3.978,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0057,Vannanparaipatti,VILLAGE,Rural,10.008618707331175,78.37312128763318,osm_node_9052554519,,4.859,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0058,Vellalur,VILLAGE,Rural,10.006077906284766,78.40294254360731,osm_node_9052554519,,7.955,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0059,Uranganpatti,VILLAGE,Rural,10.01139544389322,78.43839638202624,osm_node_9052554519,,11.56,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0060,Kurichipatti,VILLAGE,Rural,9.975950865310278,78.43690346545367,osm_node_9052554519,,12.73,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0061,Ambalakaranpatti,VILLAGE,Rural,9.974225464299105,78.39239754225346,osm_node_9052554519,,8.884,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0062,Kottagudi,VILLAGE,Rural,9.976779613318731,78.3500546562995,osm_node_9052554519,,6.184,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0063,Perungalakudi,VILLAGE,Rural,9.95123648743491,78.27012909838177,osm_node_4543308323,,10.435,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0064,Valayankulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0065,Manikkampatti,VILLAGE,Rural,9.97537585630566,78.31142117872383,osm_node_9052554519,,6.609,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0066,T.Vellalapatti,VILLAGE,Rural,9.980964163998006,78.30460962840488,osm_node_9052554519,,6.389,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0067,Marudur,VILLAGE,Rural,9.97579891930244,78.2773567377773,osm_node_9052554519,,8.714,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0068,Urukalpuliyankulam,VILLAGE,Rural,9.971610040628526,78.26745547289148,osm_node_9052554519,,9.827,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0069,Kilavikulam,VILLAGE,Rural,9.96371470397711,78.27188428223883,osm_node_9052554519,,10.094,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0070,Amoor,VILLAGE,Rural,9.949438923542717,78.27481754854956,osm_node_4543308323,,10.952,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0071,Sorukulipatti,VILLAGE,Rural,9.948229136491635,78.2791137982752,osm_node_9052554519,,10.959,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0072,Mukkampatti,VILLAGE,Rural,9.957039144039156,78.2881713855483,osm_node_9052554519,,9.598,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0073,Thiruvadavur,VILLAGE,Rural,9.95681087290777,78.3135728414408,osm_node_9052554519,,8.486,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0074,Nalukulam,VILLAGE,Rural,9.960368085288808,78.33914497549983,osm_node_9052554519,,7.788,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0075,Arasappanpatti,VILLAGE,Rural,9.949241578405172,78.34819744512478,osm_node_9052554519,,9.132,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0076,Panangudi,VILLAGE,Rural,9.948823449310504,78.36285505083183,osm_node_9052554519,,9.571,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0077,Kovilpatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0078,Veppadappu,VILLAGE,Rural,9.926929266218304,78.30106301193908,osm_node_9052554519,,12.062,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0079,Panjutti,VILLAGE,Rural,9.900276226964412,78.29349739778058,osm_node_4543308323,,14.224,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0080,Thuvarangulam,VILLAGE,Rural,9.882067616318652,78.28320382919573,osm_node_4543308323,,14.206,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0081,Keeranur,VILLAGE,Rural,9.87737754735217,78.30064243200712,osm_node_4543308323,,16.1,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0082,Vellimalai R.F.,VILLAGE,Rural,10.293979230955967,78.37009983178835,osm_node_4690323889,,26.572,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0083,Karumalai R.F.,VILLAGE,Rural,10.26662468398684,78.3342218428334,osm_node_4690323889,,22.235,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0084,Valaichcherippatti Hills,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0085,Perumalmalai Forest,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0086,A.Vellalapatti (TP),TOWN,Urban,10.071870914426984,78.28547714656682,osm_node_4690323889,,2.424,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0087,Melur (M),TOWN,Urban,10.02151329696201,78.33721249110174,osm_node_9052554519,,1.015,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0088,Kadavur,VILLAGE,Rural,10.073494833648876,78.17494941745142,osm_node_12037583999,,0.403,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0089,Naickanpatti,VILLAGE,Rural,10.056045344744994,78.20697749321751,osm_node_12037583874,,4.241,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0090,Poyyakaraipatti,VILLAGE,Rural,10.057381738698847,78.19788394599288,osm_node_12037583874,,3.241,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0091,Manjampatti,VILLAGE,Rural,10.05090524384617,78.17379829832379,osm_node_12037583875,,0.965,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0092,Chatrapatti,VILLAGE,Rural,10.061068921816922,78.16212719755093,osm_node_12037583875,,0.755,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0093,Malaipatti,VILLAGE,Rural,10.048452624938482,78.13197607193833,osm_node_12037584316,,3.108,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0094,Poolampatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0095,Velichinatham,VILLAGE,Rural,10.047274424661737,78.14689047502064,osm_node_12037584086,,1.895,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0096,Chinnapatti,VILLAGE,Rural,10.041946186298416,78.15783996755212,osm_node_12037584086,,0.558,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0097,Kallandhiri,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0098,G.pappankulam,VILLAGE,Rural,10.042571454807424,78.19842499524509,osm_node_12037583874,,3.715,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0099,Mangulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0100,Meenakshipuram,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0101,Savalakkarayan,VILLAGE,Rural,10.029824953410738,78.19753093271368,osm_node_12037584086,,4.001,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0102,Povakkudi,VILLAGE,Rural,10.031590583517788,78.19395544750925,osm_node_12037584086,,3.571,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0103,Velliyankundram,VILLAGE,Rural,10.02446817042123,78.18337535788727,osm_node_12037584086,,2.854,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0104,Appanthirupathi,VILLAGE,Rural,10.012233627417515,78.1807763424206,osm_node_12037584484,,2.86,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0105,Andaman,VILLAGE,Rural,10.031709592244408,78.17105872695294,osm_node_12037584086,,1.299,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0106,Mathur,VILLAGE,Rural,10.007102820292344,78.1966165536988,osm_node_5195230521,,4.486,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0107,Pilluseri,VILLAGE,Rural,10.0201407717499,78.20432897407824,osm_node_12037584086,,5.08,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0108,Porusupatti,VILLAGE,Rural,10.007700935929394,78.22972559471184,osm_node_4690279293,,7.016,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0109,Chettikulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0110,Periyapatti,VILLAGE,Rural,10.030407669164958,78.16002238764037,osm_node_12037584317,,0.599,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0111,Kavanur,VILLAGE,Rural,10.033362916138934,78.15079364526085,osm_node_12037584316,,0.455,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0112,Therkupethampatti,VILLAGE,Rural,10.03029482381671,78.13855258662878,osm_node_12037584316,,1.731,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0113,Siruvalai,VILLAGE,Rural,10.026632290924711,78.06367163804758,osm_node_12402095448,Samayanallur busstop,6.19,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0114,Chellanagoundanpatti,VILLAGE,Rural,10.041017011958168,78.06795451631396,osm_node_12402095448,Samayanallur busstop,7.82,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0115,Ariyur,VILLAGE,Rural,10.004878236980296,78.07673949857599,osm_node_12402095448,Samayanallur busstop,5.395,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0116,Ambalathadi,VILLAGE,Rural,10.01760803099958,78.07301112460198,osm_node_12402095448,Samayanallur busstop,5.994,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0117,Vittankulam,VILLAGE,Rural,10.035992134739914,78.04737831234834,osm_node_12402095448,Samayanallur busstop,6.536,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0118,Vairavanatham,VILLAGE,Rural,10.02752975871731,78.04244945870968,osm_node_12402095448,Samayanallur busstop,5.517,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0119,Vayalur,VILLAGE,Rural,10.019694197976476,78.05050054712402,osm_node_12402095448,Samayanallur busstop,4.879,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0120,Kulamangalam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0121,Karuvanur,VILLAGE,Rural,10.01822268826808,78.13627160767575,osm_node_12037584577,,1.865,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0122,Mandikulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0123,Paraipatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0124,Kollankulam,VILLAGE,Rural,10.022252098151885,78.19698106071681,osm_node_12037584086,,4.255,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0125,Kuruthur,VILLAGE,Rural,10.013382757052309,78.21409878176405,osm_node_5195230521,,6.358,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0126,Jothiapatti,VILLAGE,Rural,10.018777186320332,78.22194570300866,osm_node_4690279293,,6.395,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0127,Erukkalainattam,VILLAGE,Rural,10.014810499864986,78.16997133423484,osm_node_12037584484,,1.652,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0128,Usilampatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0129,Kodimangalam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0130,Keelapandi,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0131,Veerapandi,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0132,Vadugapatti,VILLAGE,Rural,10.005411517489538,78.10590961585186,osm_node_4688184592,,4.079,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0133,Sambakulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0134,Pillayarnatham,VILLAGE,Rural,10.012752762247686,78.06032160466535,osm_node_12402095448,Samayanallur busstop,4.691,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0135,Moolakurichi,VILLAGE,Rural,10.00642345251018,78.05120632894773,osm_node_12402095448,Samayanallur busstop,3.562,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0136,Thodaneri,VILLAGE,Rural,10.005525688498174,78.03972850395576,osm_node_12402095448,Samayanallur busstop,3.053,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0137,Thenur,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0138,Kallikudi,VILLAGE,Rural,9.994348961644556,78.05598389642667,osm_node_12402095448,Samayanallur busstop,2.864,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0139,Keelanedugulam,VILLAGE,Rural,10.00155829400121,78.0633137360123,osm_node_12402095448,Samayanallur busstop,3.992,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0140,Boothakudi,VILLAGE,Rural,9.992306335227545,78.11079652270959,osm_node_4688184592,,2.527,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0141,Veppangulam,VILLAGE,Rural,9.987342560891394,78.12327959488852,osm_node_4688193190,,1.574,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0142,Chettikulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0143,Maranavariendal,VILLAGE,Rural,9.999909356034223,78.1605796801137,osm_node_12037584765,,1.212,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0144,Illuppakudi,VILLAGE,Rural,9.999909356034223,78.16955577563803,osm_node_12037584766,,2.161,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0145,Poonari,VILLAGE,Rural,10.008507594161316,78.1696572931975,osm_node_12037584484,,2.005,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0146,Ayilangudi,VILLAGE,Rural,9.993542886106756,78.22326693568041,osm_node_5195230521,,6.194,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0147,Iraniyam,VILLAGE,Rural,9.99540729690322,78.17805306599044,osm_node_5195230521,,2.254,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0148,Kannikudi,VILLAGE,Rural,9.989220712620805,78.16394609041103,osm_node_5195230521,,1.467,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0149,Alattur,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0150,Pechikulam,VILLAGE,Rural,9.986790959620842,78.13039552679031,osm_node_4688193190,,1.506,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0151,Vagaikulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0152,Podumbu,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0153,Adalai,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0154,Pattakkurichchi,VILLAGE,Rural,9.985643618424252,78.06755743414854,osm_node_12402095448,Samayanallur busstop,3.607,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0155,Kovilkurundhankulam,VILLAGE,Rural,9.98501617527199,78.06323402973237,osm_node_12402095448,Samayanallur busstop,3.13,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0156,Kovilappangudi,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0157,Melapanangadi,VILLAGE,Rural,9.97995592387096,78.11613997591112,osm_node_4688184592,,1.038,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0158,Keelapanangadu,VILLAGE,Rural,9.97661986555498,78.12354920611895,osm_node_4688193190,,0.501,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0159,Kadakkinaru,VILLAGE,Rural,9.985295534763797,78.17410990023961,osm_node_5195230521,,1.057,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0160,K.Pappankulam,VILLAGE,Rural,9.988877753214256,78.17649736285675,osm_node_5195230521,,1.533,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0161,Pudupatti,VILLAGE,Rural,9.98314512460876,78.18657465828962,osm_node_5195230521,,2.015,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0162,Sembiyanendal,VILLAGE,Rural,9.991839588191697,78.1861183219845,osm_node_5195230521,,2.472,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0163,Kodikulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0164,Thamaraipatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0165,Poolampatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0166,Valaichikulam,VILLAGE,Rural,9.968425436028838,78.26096453118939,osm_node_4543308323,,9.599,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0167,Thirukanai,VILLAGE,Rural,9.958025336456704,78.26169591107416,osm_node_4543308323,,9.531,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0168,Kundukulam,VILLAGE,Rural,9.953413496302222,78.25121879160554,osm_node_4543308323,,8.364,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0169,Perakkur,VILLAGE,Rural,9.960024975825206,78.23477412970882,osm_node_4543308323,,6.618,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0170,Podasapatti,VILLAGE,Rural,9.956388118063906,78.20337230848341,osm_node_4543308323,,3.155,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0171,Narasingam (Part),VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0172,Mangalagudi,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0173,Uthangudi,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0174,Ulaganeri,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0175,Tirumohur,VILLAGE,Rural,9.950187032910671,78.20942539185586,osm_node_4543308323,,3.793,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0176,Sivalingam,VILLAGE,Rural,9.941003698646716,78.22376151880889,osm_node_4543308323,,5.501,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0177,Ilangiyendal,VILLAGE,Rural,9.950632399907647,78.2315334044402,osm_node_4543308323,,6.21,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0178,Chittakkur,VILLAGE,Rural,9.947797743966106,78.24210512058904,osm_node_4543308323,,7.382,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0179,Panaikulam,VILLAGE,Rural,9.945239326589016,78.24721522164938,osm_node_4543308323,,7.963,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0180,S.Nedungulam,VILLAGE,Rural,9.949386573813264,78.26119354574297,osm_node_4543308323,,9.461,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0181,Vellaikuppam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0182,Varaganeri,VILLAGE,Rural,9.940887391227736,78.25181861184726,osm_node_4543308323,,8.524,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0183,Nattarmangalam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0184,Rajakur,VILLAGE,Rural,9.927593428292267,78.23585588797712,osm_node_4543308323,,7.223,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0185,Mundamayagam,VILLAGE,Rural,9.933574681425942,78.21690778303974,osm_node_4543308323,,5.054,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0186,Mailangundu,VILLAGE,Rural,9.927256910074451,78.21171790339517,osm_node_4543308323,,4.904,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0187,Thindiyur,VILLAGE,Rural,9.932410776543428,78.20520259181865,osm_node_4543308323,,3.992,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0188,Thathangulam,VILLAGE,Rural,9.936918673135311,78.19830889608606,osm_node_4543308323,,3.085,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0189,Kalikappan,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0190,Ilandaikkulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0191,Pulangulam,VILLAGE,Rural,9.920852012527718,78.18459271700154,osm_node_4543308323,,3.656,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0192,Kathavanendal,VILLAGE,Rural,9.921546377120464,78.1907452172695,osm_node_4543308323,,3.837,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0193,Veerapanjan,VILLAGE,Rural,9.928164783179623,78.1952986372745,osm_node_4543308323,,3.495,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0194,Echaneri,VILLAGE,Rural,9.921103859994624,78.20487031958146,osm_node_4543308323,,4.779,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0195,Vilathur,VILLAGE,Rural,9.92040840072571,78.21569785835129,osm_node_4543308323,,5.708,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0196,Kusavikulam,VILLAGE,Rural,9.925216720386365,78.22123522225414,osm_node_4543308323,,5.905,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0197,Vallankulam,VILLAGE,Rural,9.927577147205843,78.25308569333083,osm_node_4543308323,,8.998,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0198,Idayapatti,VILLAGE,Rural,9.93525021801188,78.26064511503226,osm_node_4543308323,,9.585,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0199,Isalani,VILLAGE,Rural,9.913886707611868,78.28419887147501,osm_node_4543308323,,12.714,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0200,Thatchanendal,VILLAGE,Rural,9.917128174392897,78.27159375086327,osm_node_4543308323,,11.294,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0201,Karuppukkal,VILLAGE,Rural,9.921774157364794,78.26106947625814,osm_node_4543308323,,10.034,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0202,Varichiyur,VILLAGE,Rural,9.914900612443372,78.24914907036964,osm_node_4543308323,,9.138,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0203,Vidathakulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0204,T.Attikulam,VILLAGE,Rural,9.918024189022542,78.22258441247101,osm_node_4543308323,,6.469,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0205,Pappakudi,VILLAGE,Rural,9.91404713691729,78.19741604847181,osm_node_4543308323,,4.919,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0206,Seegankulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0207,Andarkottaram,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0208,Ilamanur,VILLAGE,Rural,9.90916419328546,78.2042323406555,osm_node_4543308323,,5.775,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0209,Pottapanayur,VILLAGE,Rural,9.907723953918698,78.22140743990485,osm_node_4543308323,,7.11,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0210,Vellakundu,VILLAGE,Rural,9.91113326072166,78.22812769056665,osm_node_4543308323,,7.415,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0211,Parayankulam,VILLAGE,Rural,9.906657581438928,78.26397649662742,osm_node_4543308323,,11.001,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0212,Alavandan,VILLAGE,Rural,9.889718455506962,78.25904640935659,osm_node_4543308323,,11.552,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0213,Kunnathur,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0214,Kozhikudi,VILLAGE,Rural,9.898969596622615,78.21599888000028,osm_node_4603530690,,7.395,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0215,Kondapettan,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0216,Karuppapillaiendal,VILLAGE,Rural,9.897456086620227,78.18273943949848,osm_node_4603530690,,3.942,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0217,Sakkimangalam (Part),VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0218,Udangundu,VILLAGE,Rural,9.888005251557114,78.21193817915561,osm_node_4603530690,,7.302,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0219,Ovalur,VILLAGE,Rural,9.8892143870642,78.23865223669252,osm_node_4543308323,,9.901,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0220,Senkottai,VILLAGE,Rural,9.879165496579482,78.26828585095708,osm_node_4543308323,,13.071,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0221,Kalimangalam,VILLAGE,Rural,9.88055524613394,78.23873657713236,osm_node_4603530690,,10.343,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0222,Karseri,VILLAGE,Rural,9.88039874959981,78.21937244691469,osm_node_4603530690,,8.38,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0223,Sakkudi,VILLAGE,Rural,9.87069986939226,78.22460047599077,osm_node_4603530690,,9.376,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0224,Ananjiyur,VILLAGE,Rural,9.86808777430658,78.24231805004439,osm_node_4603530690,,11.236,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0225,Angadimangalam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0226,Kiluvamalai R.F,VILLAGE,Rural,10.072108920370331,78.16197594588229,osm_node_12037583999,,1.387,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0227,Alagarmalai R.F,VILLAGE,Rural,10.078032025437263,78.19323454841344,osm_node_12037583999,,2.145,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0228,Anaiyur (M),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0229,Paravai (TP),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0230,Vilangudi (TP),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0231,Arumbanur (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0232,Samayanallur (CT),TOWN,Urban,9.979906453757422,78.02899583684814,osm_node_12402095448,Samayanallur busstop,0.727,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0233,Thiruppalai (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0234,Narasingam (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0235,Kannanendal (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0236,Nagavakulam (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0237,Othakadai (CT),TOWN,Urban,9.956493424223645,78.19358807621705,osm_node_4543308323,,2.103,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0238,Melamadai (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0239,Vandiyur (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0240,Sakkimangalam (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0241,Senthamangalam,VILLAGE,Rural,10.139917883185785,78.1534390527469,osm_node_12037583998,,7.281,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0242,Mettupatti,VILLAGE,Rural,10.13158879733247,78.13379531772864,osm_node_12037583998,,7.423,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0243,Chatravellalapatti,VILLAGE,Rural,10.142652806194288,78.12118221826776,osm_node_12037583998,,9.238,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0244,Valayapatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0245,Ramayagoundenpatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0246,Viralipatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0247,Nachikulam,VILLAGE,Rural,10.076104104263274,77.94146330326058,osm_node_9019320089,,6.532,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0248,Katchiakatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0249,Thethoor,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0250,Sembathi,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0251,Rajakkalpatti,VILLAGE,Rural,10.125486277347049,78.10758635726445,osm_node_12037583998,,8.978,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0252,Krishnapuram,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0253,Manickampatti,VILLAGE,Rural,10.107440559518365,78.1277411105013,osm_node_12037583998,,6.019,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0254,Vellaiyampatti,VILLAGE,Rural,10.097899284381317,78.14137078064991,osm_node_12037583998,,4.189,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0255,Kodangipatti,VILLAGE,Rural,10.117890064871036,78.15284982143615,osm_node_12037583998,,5.03,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0256,Paraipatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0257,Saranthangi,VILLAGE,Rural,10.09198561313035,78.15754762476504,osm_node_12037583998,,2.379,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0258,Muduvarpatti,VILLAGE,Rural,10.081395327125035,78.12655165279128,osm_node_12037583998,,5.162,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0259,Sukkampatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0260,Errampatti,VILLAGE,Rural,10.08930615017568,78.08924025718665,osm_node_12037583875,,9.317,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0261,Vaigasipatti,VILLAGE,Rural,10.100036755170931,78.07727359439224,osm_node_12037583998,,10.833,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0262,Andipatti,VILLAGE,Rural,9.80163182098471,77.96484490457253,osm_node_4729271994,,1.806,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0263,Chinnamanayakkanpatti,VILLAGE,Rural,10.062203212243272,77.98011586298476,osm_node_9019320089,,4.662,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0264,Thummachchampatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0265,Karupatti,VILLAGE,Rural,10.064851127130206,77.92393181092592,osm_node_9019320089,,6.587,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0266,Ayankurivithurai,VILLAGE,Rural,10.063932896009362,77.91108341943186,osm_node_9019320089,,7.577,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0267,Kovilkuruvithurai,VILLAGE,Rural,10.063344242305888,77.89666543707673,osm_node_9019320089,,8.85,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0268,Mannadimangalam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0269,Irumbadi,VILLAGE,Rural,10.053922428039645,77.93944890916804,osm_node_9019320089,,4.543,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0270,Kattakulam,VILLAGE,Rural,10.037091580004804,77.98577184400052,osm_node_9019320089,,2.689,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0271,Thanichiyam,VILLAGE,Rural,10.03778747435702,78.01016586546714,osm_node_9019320089,,5.111,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0272,Kondayampatti,VILLAGE,Rural,10.058275281462702,78.02319630606365,osm_node_9019320089,,7.403,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0273,Kalvelipatti,VILLAGE,Rural,10.05462636140755,78.04103016997493,osm_node_12402095448,Samayanallur busstop,8.498,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0274,Periya Ilandaikulam,VILLAGE,Rural,10.059177726032331,78.05108435032733,osm_node_12402095448,Samayanallur busstop,9.144,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0275,Kuthimeikipatti,VILLAGE,Rural,10.070429905324554,78.06113617852951,osm_node_12402095448,Samayanallur busstop,10.613,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0276,Kilakarai,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0277,Kovilpatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0278,Keelachinnanampatti,VILLAGE,Rural,10.07649778365829,78.0948349698568,osm_node_12037584316,,8.233,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0279,Urseri,VILLAGE,Rural,10.059003243621545,78.1003020315247,osm_node_12037584316,,6.674,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0280,Adanur,VILLAGE,Rural,9.727455635093254,77.89315201788084,osm_node_5493036823,சோலைபட்டி,2.335,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0281,Vavidamaruthur,VILLAGE,Rural,10.042438339740867,78.11281905442601,osm_node_12037584316,,4.713,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0282,Alagapuri,VILLAGE,Rural,10.054810387343348,78.07155374683953,osm_node_12402095448,Samayanallur busstop,9.371,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0283,Chinnailandaikulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0284,Amaradakki,VILLAGE,Rural,10.039675642913,78.05645262187048,osm_node_12402095448,Samayanallur busstop,7.191,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0285,Sambakulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0286,Parali,VILLAGE,Rural,10.028412950835447,78.07721521671229,osm_node_12402095448,Samayanallur busstop,7.2,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0287,Kallanai,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0288,Achchampatti,VILLAGE,Rural,10.031451259338631,78.12444928250216,osm_node_12037584316,,3.272,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0289,Pannaikudi,VILLAGE,Rural,10.02913225583926,78.12761903109296,osm_node_12037584316,,2.934,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0290,Tandalai,VILLAGE,Rural,10.018924312144993,78.09954556436452,osm_node_4688184592,,5.732,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0291,Manianji,VILLAGE,Rural,10.008725669110712,78.09636589981451,osm_node_4688184592,,4.862,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0292,Kumaram,VILLAGE,Rural,10.010191576648513,78.08801120219368,osm_node_4688184592,,5.511,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0293,Tattankulam,VILLAGE,Rural,10.007959786469907,78.030424923221,osm_node_12402095448,Samayanallur busstop,3.333,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0294,Chittalangudi,VILLAGE,Rural,10.021947996081188,78.02873790362068,osm_node_12402095448,Samayanallur busstop,4.898,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0295,Nagari,VILLAGE,Rural,10.01423730864525,78.01520220602416,osm_node_12402095448,Samayanallur busstop,4.561,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0296,Thiruvalavayanallur,VILLAGE,Rural,10.012520889019571,78.00551749411504,osm_node_8999986587,RMS Bus stop,3.837,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0297,Nedungulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0298,Thirumalnattam,VILLAGE,Rural,10.012178953808274,77.98604843153824,osm_node_8999986587,RMS Bus stop,1.71,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0299,Mullipallam,VILLAGE,Rural,10.020177654372876,77.93284850701275,osm_node_9019305472,,3.645,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0300,Kovilthenkarai,VILLAGE,Rural,10.019751442446344,77.9556135963579,osm_node_9019305472,,1.179,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0301,Ayanthenkarai,VILLAGE,Rural,10.002767529893957,77.95318033629329,osm_node_8999986587,RMS Bus stop,2.077,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0302,Katchirairuppu,VILLAGE,Rural,10.003465515330308,77.97282759714295,osm_node_8999986587,RMS Bus stop,0.797,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0303,Thiruvedagam,VILLAGE,Rural,9.998013877011257,77.99102522680349,osm_node_8999986587,RMS Bus stop,2.624,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0304,Mellakkal,VILLAGE,Rural,9.98491044156342,77.97469928432949,osm_node_8999986587,RMS Bus stop,2.856,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0305,Sirumalai R.F.,VILLAGE,Rural,10.155907096350584,78.03411629160615,osm_node_9019320089,,16.587,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0306,Erakkalamalai RF,VILLAGE,Rural,10.180664434367488,78.13418291893649,osm_node_12037583998,,12.254,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0307,PerumalaiR.F.,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0308,Katchiakatti R.F.,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0309,Sembathi R.F,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0310,Usilampatti R.F,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0311,Vaguthumalai R.F.,VILLAGE,Rural,10.08487179446272,78.03953271205265,osm_node_9019320089,,10.61,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0312,Mannadimangalam R.F.,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0313,Kodimangalam R.F.,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0314,Vadipatti (TP),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0315,Palamedu (TP),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0316,Sholavandan (TP),TOWN,Urban,10.032944200505009,77.9683080857858,osm_node_9019320089,,1.174,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0317,Alanganallur (TP),TOWN,Urban,10.046918242500228,78.0925837885109,osm_node_12037584316,,6.983,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0318,Kalluthu,VILLAGE,Rural,10.05691687148957,77.82602865408435,osm_node_4688161590,,13.621,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0319,Panamoopanpatti,VILLAGE,Rural,10.057565518263626,77.85948248815956,osm_node_9019320089,,12.304,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0320,Eravarpatti,VILLAGE,Rural,10.04462563679306,77.86902893284287,osm_node_9019320089,,10.907,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0321,Sakkarappanaickanur,VILLAGE,Rural,10.024025536528764,77.88100451858074,osm_node_9019305472,,9.316,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0322,Thimmanatham,VILLAGE,Rural,10.016635954743736,77.83077401884643,osm_node_4688161590,,11.543,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0323,Uthappanaickanur,VILLAGE,Rural,10.027205130252302,77.77343482703603,osm_node_4688161590,,7.307,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0324,Pappapatti,VILLAGE,Rural,10.013290115658712,77.85471488426128,osm_node_9019305472,,12.234,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0325,Poduvarpatti,VILLAGE,Rural,9.999590654020013,77.86614938185022,osm_node_9019305472,,11.229,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0326,Ayyanarkulam,VILLAGE,Rural,9.993265890642746,77.88738066111864,osm_node_9019305472,,9.202,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0327,Vikkiramangalam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0328,Mudalaikulam,VILLAGE,Rural,9.982107051268894,77.92949901609732,osm_node_8999986587,RMS Bus stop,5.479,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0329,Panniyan,VILLAGE,Rural,9.965495701926567,77.96746453094988,osm_node_8999986587,RMS Bus stop,4.99,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0330,Kannanur,VILLAGE,Rural,9.958905175671465,77.94496869853576,osm_node_8999986587,RMS Bus stop,6.362,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0331,Kodikulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0332,Vinnakudi,VILLAGE,Rural,9.971471089126515,77.88175629938095,osm_node_8999986587,RMS Bus stop,10.638,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0333,Kuruvakudi,VILLAGE,Rural,9.977999797499791,77.86592271345151,osm_node_8999986587,RMS Bus stop,12.006,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0334,Sadaichipatti,VILLAGE,Rural,9.984904111496022,77.85232029553663,osm_node_4688161590,,12.925,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0335,Pudupatti(Anaiyur),VILLAGE,Rural,9.98976933955985,77.84235522476378,osm_node_4688161590,,11.909,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0336,Sirupatti,VILLAGE,Rural,9.993802598619322,77.83091084518153,osm_node_4688161590,,10.756,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0337,Keeripatti,VILLAGE,Rural,9.98599735724088,77.81817455642081,osm_node_4688161590,,9.228,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0338,Nadupatti,VILLAGE,Rural,10.004010458519684,77.79588829777138,osm_node_4688161590,,7.491,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0339,Doddappanaickanur,VILLAGE,Rural,9.976015912157742,77.71858430892792,osm_node_4688161590,,1.803,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0340,Nakkalapatti,VILLAGE,Rural,9.979656923347598,77.74923781090123,osm_node_4688161590,,1.713,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0341,Seemanuthu,VILLAGE,Rural,9.996745301352007,77.77109416698445,osm_node_4688161590,,4.731,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0342,Meikkilarpatti,VILLAGE,Rural,9.979775100549078,77.80565372540158,osm_node_4688161590,,7.783,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0343,Boodipuram,VILLAGE,Rural,9.974186873180953,77.82458317920184,osm_node_4688161590,,9.826,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0344,Krishnapuram,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0345,Kattakaruppanpatti,VILLAGE,Rural,9.96708121000366,77.84601497131757,osm_node_4688161590,,12.194,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0346,Valandur,VILLAGE,Rural,9.954398613876371,77.8788185182292,osm_node_8999986587,RMS Bus stop,11.812,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0347,Jothimanickam,VILLAGE,Rural,9.957952287838475,77.90850958507717,osm_node_8999986587,RMS Bus stop,8.945,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0348,Kovilankulam,VILLAGE,Rural,9.946507123146125,77.91965203834414,osm_node_8999986587,RMS Bus stop,9.019,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0349,Pullaneri,VILLAGE,Rural,9.941480710513916,77.94648082092716,osm_node_8999986587,RMS Bus stop,8.091,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0350,Karumathur,VILLAGE,Rural,9.920543832845734,77.93196348527187,osm_node_8999986587,RMS Bus stop,10.835,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0351,Nattarmangalam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0352,Ariyapatti,VILLAGE,Rural,9.946049965278384,77.84581075696411,osm_node_4688161590,,12.531,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0353,Pottulupatti,VILLAGE,Rural,9.955606915069374,77.83425637485223,osm_node_4688161590,,11.067,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0354,Usilampatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0355,Sikkampatti,VILLAGE,Rural,9.961212171582812,77.80300115377798,osm_node_4688161590,,7.588,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0356,Pothampatti,VILLAGE,Rural,9.937561617146224,77.8030016856406,osm_node_4688161590,,8.47,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0357,Sembatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0358,Thidian,VILLAGE,Rural,9.922093103399291,77.87910573878847,osm_node_8999986587,RMS Bus stop,14.015,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0359,Poruppumethupatti,VILLAGE,Rural,9.931816366014072,77.87757459041532,osm_node_8999986587,RMS Bus stop,13.408,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0360,Perumalpatti,VILLAGE,Rural,9.879447559566952,77.87602957370953,osm_node_4729268296,,12.477,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0361,Thummakundu,VILLAGE,Rural,9.876401313089383,77.85878380583375,osm_node_4729268296,,13.467,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0362,Sindupatti,VILLAGE,Rural,9.90246038925522,77.8632821664656,osm_node_4729268296,,15.364,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0363,Veppanuthu,VILLAGE,Rural,9.906921225262106,77.8374587864354,osm_node_4688161590,,13.462,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0364,Ayanmethupatti,VILLAGE,Rural,9.917904274561527,77.81764696021133,osm_node_4688161590,,10.979,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0365,Vagurani,VILLAGE,Rural,9.905021546342889,77.80467921885105,osm_node_4688161590,,10.798,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0366,Eramarpatti,VILLAGE,Rural,9.912474341961287,77.7745078219041,osm_node_4688161590,,8.064,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0367,Nallathevanpatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0368,Jothilnaickanur,VILLAGE,Rural,9.885890499982608,77.7547394673109,osm_node_4688161590,,9.991,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0369,Manuthu,VILLAGE,Rural,9.88999317744018,77.77243649221043,osm_node_4688161590,,10.165,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0370,Allikundam,VILLAGE,Rural,9.880362183642752,77.79324640699735,osm_node_4688161590,,12.179,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0371,Thummalapatti,VILLAGE,Rural,9.867981103832408,77.77968909631866,osm_node_4688161590,,12.728,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0372,Nagamalai   RF,VILLAGE,Rural,10.043031133234011,77.885125887728,osm_node_9019320089,,9.153,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0373,Vikkiramangalam RF,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0374,Nallathevanpatti RF,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0375,Usilampatti (M),TOWN,Urban,9.958817600617344,77.78489916871936,osm_node_4688161590,,5.721,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0376,Peryampatti,VILLAGE,Rural,9.870746872620522,77.66594068327814,osm_node_4688161590,,13.702,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0377,Uthapuram,VILLAGE,Rural,9.878743925520125,77.7116695954902,osm_node_4688161590,,10.847,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0378,E. Kottaipatti,VILLAGE,Rural,9.8795780279653,77.72859587219254,osm_node_4688161590,,10.475,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0379,Tadayampatti,VILLAGE,Rural,9.886041208500682,77.7394284533143,osm_node_4688161590,,9.747,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0380,Manibamettupatti,VILLAGE,Rural,9.865721960465269,77.74985857323546,osm_node_4688161590,,12.105,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0381,Vannankulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0382,Perungamanallur,VILLAGE,Rural,9.86881994455715,77.81359501263273,osm_node_4688161590,,14.494,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0383,Kalappanpatti,VILLAGE,Rural,9.855890884962882,77.83952028775995,osm_node_5493036823,சோலைபட்டி,13.482,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0384,Sembarani,VILLAGE,Rural,9.8437495741273,77.82888135461667,osm_node_5493036823,சோலைபட்டி,12.632,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0385,Kuppalnatham,VILLAGE,Rural,9.832371731652689,77.8145401243114,osm_node_5493036823,சோலைபட்டி,12.279,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0386,Chinnakattalai,VILLAGE,Rural,9.845262377618775,77.7996725430309,osm_node_5493036823,சோலைபட்டி,14.383,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0387,Periyakattalai,VILLAGE,Rural,9.84815478375734,77.78239498922954,osm_node_4688161590,,14.887,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0388,Adikaripatti,VILLAGE,Rural,9.837901963510998,77.75894946968725,osm_node_4688161590,,15.316,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0389,Thirumanickam,VILLAGE,Rural,9.840787133023792,77.73346022728353,osm_node_4688161590,,14.767,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0390,Melathirumanikkam,VILLAGE,Rural,9.850343520190677,77.71508299064983,osm_node_4688161590,,13.874,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0391,Soolapuram,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0392,Selanayakkanpatti,VILLAGE,Rural,9.860776886963126,77.66300966349012,osm_node_4688161590,,14.808,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0393,Mallapuram,VILLAGE,Rural,9.809573436400534,77.64778682964777,osm_node_4688161590,,20.581,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0394,Thullukkuttinayakkanur,VILLAGE,Rural,9.798062376784973,77.6828542016084,osm_node_4688161590,,20.331,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0395,Pappinaickenpatti,VILLAGE,Rural,9.81571502718896,77.71845745980983,osm_node_4688161590,,17.646,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0396,Kudippatti,VILLAGE,Rural,9.80274364970552,77.73824882264113,osm_node_5493036823,சோலைபட்டி,16.64,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0397,Kethuvarpatti,VILLAGE,Rural,9.81150684881752,77.76226494364931,osm_node_5493036823,சோலைபட்டி,14.791,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0398,Jambalapuram,VILLAGE,Rural,9.818972619342064,77.77937989956764,osm_node_5493036823,சோலைபட்டி,13.76,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0399,Avalaseri,VILLAGE,Rural,9.831232836486327,77.77648529347243,osm_node_5493036823,சோலைபட்டி,14.897,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0400,Sedapatti,VILLAGE,Rural,9.822000461126883,77.79661616111343,osm_node_5493036823,சோலைபட்டி,12.603,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0401,Poosalapuram,VILLAGE,Rural,9.823342195562825,77.83761652976204,osm_node_5493036823,சோலைபட்டி,10.17,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0402,Nagayapuram,VILLAGE,Rural,9.79684578627752,77.84534949919254,osm_node_5493036823,சோலைபட்டி,7.152,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0403,Mangalaseru,VILLAGE,Rural,9.796785225293108,77.80716760602029,osm_node_5493036823,சோலைபட்டி,9.841,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0404,Kudiseri,VILLAGE,Rural,9.79246513003066,77.78583587871148,osm_node_5493036823,சோலைபட்டி,11.482,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0405,Attipatti,VILLAGE,Rural,9.781348957496402,77.75157427303432,osm_node_5493036823,சோலைபட்டி,14.402,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0406,Vandari,VILLAGE,Rural,9.775120552777304,77.71653729627585,osm_node_5493036823,சோலைபட்டி,17.921,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0407,Vittilpatti,VILLAGE,Rural,9.785981699221145,77.70751159092322,osm_node_5493036823,சோலைபட்டி,19.173,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0408,Saptur,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0409,Chinnapoolampatti,VILLAGE,Rural,9.755404809260794,77.7911200358676,osm_node_5493036823,சோலைபட்டி,9.474,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0410,Muthunagayapuram II Bit,VILLAGE,Rural,9.768030843295424,77.8049033878399,osm_node_5493036823,சோலைபட்டி,8.403,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0411,Muthunagayapuram I Bit,VILLAGE,Rural,9.782512263164088,77.83640825653495,osm_node_5493036823,சோலைபட்டி,6.417,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0412,Mathakkarai,VILLAGE,Rural,9.771301337439816,77.82093858668173,osm_node_5493036823,சோலைபட்டி,6.974,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0413,Chinnaredddipatti,VILLAGE,Rural,9.765499098327917,77.83664882570689,osm_node_5493036823,சோலைபட்டி,5.168,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0414,Iswaraberi,VILLAGE,Rural,9.750724095498772,77.84951609711487,osm_node_5493036823,சோலைபட்டி,3.149,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0415,Kavundanpatti,VILLAGE,Rural,9.760822436892887,77.86129671016347,osm_node_5493036823,சோலைபட்டி,2.818,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0416,Appakkarai,VILLAGE,Rural,9.785811101401933,77.89866896381884,osm_node_4729268296,,5.141,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0417,Kunnathur,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0418,Genjampatti,VILLAGE,Rural,9.721529738984264,77.91804234580874,osm_node_5493036823,சோலைபட்டி,5.034,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0419,Adanur,VILLAGE,Rural,9.727455635093254,77.89315201788084,osm_node_5493036823,சோலைபட்டி,2.335,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0420,Lakshmipuram,VILLAGE,Rural,9.717883330738625,77.86776624577237,osm_node_5493036823,சோலைபட்டி,2.642,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0421,Vannivelampatti,VILLAGE,Rural,9.73923947196212,77.85952730150493,osm_node_5493036823,சோலைபட்டி,1.827,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0422,Subbalapuram,VILLAGE,Rural,9.745108734006394,77.82240220007287,osm_node_5493036823,சோலைபட்டி,5.919,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0423,Kilangulam,VILLAGE,Rural,9.725712955801328,77.82444458984796,osm_node_5493036823,சோலைபட்டி,5.892,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0424,Salichandai,VILLAGE,Rural,9.720007066308504,77.80833666158331,osm_node_5493036823,சோலைபட்டி,7.765,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0425,Peraiyur,VILLAGE,Rural,9.718477197190474,77.79835541844687,osm_node_5493036823,சோலைபட்டி,8.862,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0426,Silaimalaipatti,VILLAGE,Rural,9.711213705974068,77.78705755885026,osm_node_5493036823,சோலைபட்டி,10.283,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0427,S.Keelapatti,VILLAGE,Rural,9.704203110464276,77.76733475439906,osm_node_5493036823,சோலைபட்டி,12.58,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0428,Sandaiyur,VILLAGE,Rural,9.716268783479846,77.72969629243838,osm_node_5493036823,சோலைபட்டி,16.271,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0429,Koovalapuram,VILLAGE,Rural,9.682802597016584,77.77506099872667,osm_node_5493036823,சோலைபட்டி,12.786,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0430,Madagam,VILLAGE,Rural,9.67203422837018,77.79992593267723,osm_node_5493036823,சோலைபட்டி,11.278,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0431,Kadaneri,VILLAGE,Rural,9.705324407599544,77.82213056268975,osm_node_5493036823,சோலைபட்டி,7.076,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0432,Vairavi Ammapatti,VILLAGE,Rural,9.714226755704122,77.83919475070002,osm_node_5493036823,சோலைபட்டி,4.973,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0433,Karaikeni,VILLAGE,Rural,9.689162318715155,77.88198975087388,osm_node_5493036823,சோலைபட்டி,5.705,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0434,Velambur,VILLAGE,Rural,9.663223038102824,77.86396951504625,osm_node_5493036823,சோலைபட்டி,8.658,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0435,Vaiyur,VILLAGE,Rural,9.683104367644033,77.8629110050142,osm_node_5493036823,சோலைபட்டி,6.507,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0436,Nallamaran,VILLAGE,Rural,9.681879248281188,77.83793943155402,osm_node_5493036823,சோலைபட்டி,7.716,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0437,Silarpatti,VILLAGE,Rural,9.670471100593703,77.82126312353603,osm_node_5493036823,சோலைபட்டி,9.811,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0438,Gopalapuram,VILLAGE,Rural,9.657712351351226,77.80483730081966,osm_node_5493036823,சோலைபட்டி,12.048,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0439,Jari Usilampatti,VILLAGE,Rural,9.66314206322918,77.78916555911363,osm_node_5493036823,சோலைபட்டி,12.816,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0440,Sittilotti,VILLAGE,Rural,9.66350677207902,77.77624822105784,osm_node_5493036823,சோலைபட்டி,13.877,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0441,Paraipatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0442,Muruganeri,VILLAGE,Rural,9.64760604886656,77.80919449141741,osm_node_5493036823,சோலைபட்டி,12.64,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0443,Sengulam,VILLAGE,Rural,9.646634959226583,77.83356558906789,osm_node_5493036823,சோலைபட்டி,11.399,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0444,Elumalai RF,VILLAGE,Rural,9.883995037298895,77.65169303269255,osm_node_4688161590,,13.499,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0445,Saptur RF,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0446,Elumalai (TP),TOWN,Urban,9.879240609767695,77.68218857393536,osm_node_4688161590,,11.972,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0447,T.Kallupatti (TP),TOWN,Urban,9.727411614641875,77.84930904546349,osm_node_5493036823,சோலைபட்டி,3.267,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0448,Peraiyur (TP),TOWN,Urban,9.736926383081354,77.78486342518508,osm_node_5493036823,சோலைபட்டி,10.013,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0449,Kokkulam (Anaiyur),VILLAGE,Rural,9.944120191919936,77.96558227030826,osm_node_8999986587,RMS Bus stop,7.376,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0450,K.Puliyankulam,VILLAGE,Rural,9.951437067759102,77.99198607390034,osm_node_12550809338,,5.392,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0451,Kinnimangalam,VILLAGE,Rural,9.925241223119944,77.98269503915844,osm_node_12550799822,மாவு மில் பேருந்து நிறுத்தம்,6.244,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0452,Karadikal,VILLAGE,Rural,9.897274777902048,77.98355666286155,osm_node_9919709288,Thoppur,5.447,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0453,Melandal,VILLAGE,Rural,9.898767073181045,77.93378494950147,osm_node_9919709290,Austinpatti,10.493,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0454,Puliyakavundanpatti,VILLAGE,Rural,9.9054260098522,77.91925131812349,osm_node_9919709290,Austinpatti,12.237,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0455,Vagaikulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0456,Alagusirai,VILLAGE,Rural,9.889466197430506,77.91589299462632,osm_node_4729271995,,11.272,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0457,Ponnamangalam,VILLAGE,Rural,9.89046010483808,77.94294967884304,osm_node_9919709290,Austinpatti,9.269,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0458,Vannankulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0459,Kunnamampatti,VILLAGE,Rural,9.887681558290524,77.96863223831969,osm_node_9919709290,Austinpatti,6.481,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0460,Josyar Alangulam,VILLAGE,Rural,9.881528226588154,77.95808548958266,osm_node_9919709290,Austinpatti,7.435,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0461,Chittalai,VILLAGE,Rural,9.867152871693891,77.94991045162135,osm_node_4729271995,,8.142,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0462,Pungankulam,VILLAGE,Rural,9.87433668863271,77.9330279096944,osm_node_4729271995,,9.139,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0463,Kandai,VILLAGE,Rural,9.87413482412418,77.91756449635822,osm_node_4729271995,,9.612,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0464,Erramalampatti,VILLAGE,Rural,9.874148416255109,77.9058240227706,osm_node_4729271995,,10.164,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0465,Kangayanatham,VILLAGE,Rural,9.877675467571953,77.88798153792527,osm_node_4729271995,,11.547,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0466,Pokkampatti,VILLAGE,Rural,9.856277143215785,77.88222284316632,osm_node_4729268296,,10.073,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0467,Pannikundu,VILLAGE,Rural,9.85710969167787,77.8990067484952,osm_node_4729268296,,8.987,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0468,Sathangudi,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0469,Urappanur,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0470,Chettikulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0471,Uchapatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0472,Dharmathupatti,VILLAGE,Rural,9.847295321728602,78.00391717430757,osm_node_9919709291,Austinpatti,3.316,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0473,Palakkapudupatti,VILLAGE,Rural,9.848186365862258,78.02058979616905,osm_node_9919709291,Austinpatti,2.337,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0474,Chockanathanpatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0475,S.Puliankulam,VILLAGE,Rural,9.830609697173056,78.02981462833905,osm_node_9919709291,Austinpatti,4.276,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0476,Kappalur,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0477,Maravankulam,VILLAGE,Rural,9.828426486858852,78.00756990173713,osm_node_9919709291,Austinpatti,4.872,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0478,Kudiraicharikulam,VILLAGE,Rural,9.843155542515298,77.99218484942828,osm_node_9919709291,Austinpatti,4.58,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0479,Kadukulam,VILLAGE,Rural,9.8378256245165,77.96114118348413,osm_node_4729271995,,5.023,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0480,Ammapatti,VILLAGE,Rural,9.838463138161734,77.90108572461796,osm_node_4729268296,,7.215,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0481,Thangalacheri,VILLAGE,Rural,9.83873767214849,77.86093935770919,osm_node_4729268296,,10.696,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0482,Madippanur,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0483,Alappalacheri,VILLAGE,Rural,9.796984626594073,77.85752871809729,osm_node_5493036823,சோலைபட்டி,6.642,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0484,Sowdarpatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0485,Ponnampatti,VILLAGE,Rural,9.802978540843208,77.89341818487706,osm_node_4729268296,,5.859,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0486,Kilavaneri,VILLAGE,Rural,9.81018438297682,77.90867219841678,osm_node_4729268296,,4.581,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0487,Naduvakkottai,VILLAGE,Rural,9.797419001104362,77.91764988160921,osm_node_4729268296,,3.134,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0488,Tirali,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0489,Andipatti,VILLAGE,Rural,9.80163182098471,77.96484490457253,osm_node_4729271994,,1.806,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0490,Karisalpatti,VILLAGE,Rural,9.81266299583708,77.97187372565881,osm_node_4729271994,,3.149,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0491,Melakottai,VILLAGE,Rural,9.787613753289977,77.98522150302813,osm_node_4729271994,,3.884,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0492,Vadagarai,VILLAGE,Rural,9.806309498116692,78.00508199232772,osm_node_4729271994,,6.154,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0493,Vidathakulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0494,Virusankulam,VILLAGE,Rural,9.809961403420644,78.04363302071118,osm_node_12069133741,,5.71,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0495,Ulagani,VILLAGE,Rural,9.781133490572673,78.04343887053139,osm_node_12069133741,,5.836,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0496,Maikkudi,VILLAGE,Rural,9.783181776005623,78.02238960847939,osm_node_12965833737,,5.901,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0497,Nadukottai,VILLAGE,Rural,9.77851185334292,77.99232945896568,osm_node_12965833737,,3.211,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0498,Mallampatti,VILLAGE,Rural,9.773682671250308,78.00408076759987,osm_node_12965833737,,3.656,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0499,Giriyagoundanpatti,VILLAGE,Rural,9.775155898256614,77.99643545114304,osm_node_12965833737,,3.163,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0500,Chettipillayarnatham,VILLAGE,Rural,9.791317283983632,77.9703663515811,osm_node_4729271994,,2.212,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0501,Rayapalayam,VILLAGE,Rural,9.781222273575349,77.97226644746081,osm_node_4729271994,,2.784,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0502,Melanesaneri,VILLAGE,Rural,9.76996474657435,77.9599439973008,osm_node_12965833737,,2.685,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0503,T.Pudupatti (Tirumangalam),VILLAGE,Rural,9.779359768278445,77.92408174625174,osm_node_4729268296,,2.636,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0504,Sengappadai,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0505,Swamimallampatti,VILLAGE,Rural,9.750960933185231,77.94859063440316,osm_node_12965833738,,3.182,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0506,Karisalkalampatti,VILLAGE,Rural,9.747454649457628,77.96245448014187,osm_node_12965833738,,1.77,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0507,Keelanesaneri,VILLAGE,Rural,9.760245698916991,77.97296268037174,osm_node_12965833737,,0.925,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0508,Sivarakottai,VILLAGE,Rural,9.740940713090875,77.9856995105228,osm_node_13588886456,Sivarakottai Bus Stop,0.404,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0509,Arasapatti,VILLAGE,Rural,9.748316896143132,78.00861873886795,osm_node_13588886456,Sivarakottai Bus Stop,3.031,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0510,Valayankulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0511,Nedungulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0512,Chinnaulagani,VILLAGE,Rural,9.764097146203326,78.03714275579986,osm_node_13588886456,Sivarakottai Bus Stop,6.57,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0513,Kallanai,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0514,Achangulam,VILLAGE,Rural,9.7746404653371,78.05461747874332,osm_node_12069133741,,5.007,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0515,Koodakovil,VILLAGE,Rural,9.760107170735283,78.07205977498656,osm_node_12069133741,,4.786,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0516,Melauppiligundu,VILLAGE,Rural,9.75014641085501,78.05904898495615,osm_node_12069133741,,6.497,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0517,Thoombakulam,VILLAGE,Rural,9.74379022004258,78.03877815299657,osm_node_13588886456,Sivarakottai Bus Stop,6.23,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0518,Kokkulam (Thirumal),VILLAGE,Rural,9.735106557262174,78.05481604690328,osm_node_13588886456,Sivarakottai Bus Stop,8.005,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0519,Tirumal,VILLAGE,Rural,9.718420999616765,78.05368893110278,osm_node_13588886456,Sivarakottai Bus Stop,8.243,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0520,Paraikulam,VILLAGE,Rural,9.713318382072336,78.02716364574994,osm_node_13588886456,Sivarakottai Bus Stop,5.821,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0521,Saluppapillayarnatham,VILLAGE,Rural,9.720821381131437,78.00969345144983,osm_node_13588886456,Sivarakottai Bus Stop,3.766,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0522,Vellakulam (K),VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0523,Kalligudi,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0524,Pudukulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0525,Villur,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0526,Kasipuram,VILLAGE,Rural,9.673195731269992,77.91310379829909,osm_node_4433007350,,5.902,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0527,Tennamanallur,VILLAGE,Rural,9.67672649830933,77.92504324446966,osm_node_4433007350,,4.612,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0528,Odaippatti,VILLAGE,Rural,9.689482124051572,77.99532734234712,osm_node_4433007350,,3.607,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0529,Idayanathan,VILLAGE,Rural,9.697837214647492,78.0057564282701,osm_node_4433007350,,5.068,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0530,Chennampatti,VILLAGE,Rural,9.684396197479682,78.01059986173425,osm_node_4433007350,,4.948,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0531,Kurayur,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0532,Maruthangudi,VILLAGE,Rural,9.691284059330428,78.05539994901281,osm_node_13588886456,Sivarakottai Bus Stop,9.753,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0533,Vellakulam (S),VILLAGE,Rural,9.70312820311948,78.07050474091398,osm_node_13588886456,Sivarakottai Bus Stop,10.569,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0534,Karukkuvaipatti,VILLAGE,Rural,9.692683908930816,78.0819933899104,osm_node_12069133741,,11.704,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0535,Sundarangundu,VILLAGE,Rural,9.685365345362658,78.07891186340046,osm_node_13588886456,Sivarakottai Bus Stop,12.285,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0536,Veppankulam,VILLAGE,Rural,9.680978160260318,78.06158876851231,osm_node_4433007350,,10.411,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0537,Iluppakulam,VILLAGE,Rural,9.670904548499662,78.07371066005112,osm_node_4433007350,,11.705,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0538,Peikkulam,VILLAGE,Rural,9.655886155555365,78.01244906642691,osm_node_4433007350,,5.34,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0539,Kokkalancheri,VILLAGE,Rural,9.649821540087084,77.98123443587731,osm_node_4433007350,,3.021,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0540,Nallamanaikenpatti,VILLAGE,Rural,9.658874857555515,77.96711311899574,osm_node_4433007350,,1.577,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0541,Maithanpatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0542,Chittoor,VILLAGE,Rural,9.66472475942452,77.93663559155573,osm_node_4433007350,,3.45,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0543,Puliankulam (Madavanaickanur),VILLAGE,Rural,9.649187290659494,77.90623207360937,osm_node_4433007350,,7.166,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0544,Thirumangalam (M),TOWN,Urban,9.829906111438415,77.9827639765561,osm_node_4729271994,,5.352,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0545,Kodimangalam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0546,Melamathur,VILLAGE,Rural,9.966289047865017,78.01748967760507,osm_node_12402095448,Samayanallur busstop,2.384,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0547,Keelamathur,VILLAGE,Rural,9.964858728278235,78.03356091996531,osm_node_12402095448,Samayanallur busstop,1.519,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0548,Kilamathikattinan,VILLAGE,Rural,9.950051257195902,78.04129257013348,osm_node_12550809338,,1.573,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0549,Thuvariman,VILLAGE,Rural,9.95158494249203,78.05559870619464,osm_node_9793501299,Nagamalai Pudukottai,1.926,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0550,Achampattu,VILLAGE,Rural,9.946009048845257,78.06848559537073,osm_node_9793501301,Achampathu,0.849,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0551,Erkudi,VILLAGE,Rural,9.9328898688757,78.06973703110634,osm_node_9793501302,Achampathu,0.673,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0552,Sambakudi,VILLAGE,Rural,9.930572463265714,78.06182169467925,osm_node_9793501302,Achampathu,1.049,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0553,Pudukulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0554,Vadivelkarai,VILLAGE,Rural,9.92381913219458,78.05184816125643,osm_node_9793501300,Nagamalai Pudukottai,1.178,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0555,Tattanur,VILLAGE,Rural,9.905849768999436,78.04756875574182,osm_node_763658931,Thirunagar 5th Stop,2.264,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0556,Kilakuyilkudi,VILLAGE,Rural,9.913978226735004,78.04342121130946,osm_node_9793501298,Jeyaraj Nadar Palli,2.317,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0557,Melakuyilkudi,VILLAGE,Rural,9.917589981662385,78.03249308374757,osm_node_12550799822,மாவு மில் பேருந்து நிறுத்தம்,2.15,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0558,Vadapalanji,VILLAGE,Rural,9.932545820905624,78.00669803874732,osm_node_12550799822,மாவு மில் பேருந்து நிறுத்தம்,3.52,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0559,Thenpalanji,VILLAGE,Rural,9.90755291065323,78.00059419201517,osm_node_9919709288,Thoppur,4.763,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0560,K.Pudupatti,VILLAGE,Rural,9.890505106731474,78.00377462269844,osm_node_9919709288,Thoppur,3.172,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0561,sakkilipatti,VILLAGE,Rural,9.905750953665311,78.01376213704557,osm_node_9919709288,Thoppur,3.864,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0562,Vedarpuliankulam,VILLAGE,Rural,9.89910960972064,78.02332673041798,osm_node_9919709288,Thoppur,2.869,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0563,Thoppur,VILLAGE,Rural,9.877296584711363,78.01844948769113,osm_node_9919709288,Thoppur,1.031,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0564,Chinthamani,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0565,Kallambal,VILLAGE,Rural,9.885856413109016,78.16482016172944,osm_node_519011166,Anupanadi Bus Stop,2.967,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0566,Puliyankulam,VILLAGE,Rural,9.885376243414097,78.17722316653482,osm_node_519011166,Anupanadi Bus Stop,4.1,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0567,Panaiyur,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0568,Kudalsengulam,VILLAGE,Rural,9.843518634313952,78.12117347992915,osm_node_12070877951,,1.775,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0569,Perungudi,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0570,Valanendal,VILLAGE,Rural,9.844684215081733,78.06487051778245,osm_node_9919709284,Harveypatti,3.993,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0571,Nilaiyur (Part),VILLAGE,Rural,9.861654008733606,78.04779855904866,osm_node_9919709286,Thirunagar 2nd Stop,2.314,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0572,Periya Alangulam,VILLAGE,Rural,9.818751126326562,78.05774069256353,osm_node_12069133741,,4.648,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0573,Soorakkulam,VILLAGE,Rural,9.832523539111047,78.06142062159985,osm_node_12114296243,,4.503,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0574,Valayapatti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0575,Thottiyapatti,VILLAGE,Rural,9.815923698737878,78.07538257401865,osm_node_12069133741,,2.92,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0576,Valayankulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0577,Pappanodai,VILLAGE,Rural,9.829231569138123,78.10801180108739,osm_node_12114296243,,0.691,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0578,Ramankulam,VILLAGE,Rural,9.82657882765882,78.11457404046772,osm_node_12114296243,,1.465,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0579,Kudiraikutti,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0580,Kusavankundu,VILLAGE,Rural,9.827607141298756,78.12845828665908,osm_node_12114296243,,2.889,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0581,Kusavapatti,VILLAGE,Rural,9.81667930614174,78.15445465269704,osm_node_12114296243,,5.949,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0582,Viradhanur,VILLAGE,Rural,9.81221346729805,78.17262518442877,osm_node_12114296243,,7.998,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0583,Moothankulam,VILLAGE,Rural,9.80751256950543,78.1885006415066,osm_node_12114296243,,9.815,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0584,Panaikulam,VILLAGE,Rural,9.945239326589016,78.24721522164938,osm_node_4543308323,,7.963,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0585,Muthupilli Alangulam,VILLAGE,Rural,9.795680403813275,78.18375024377949,osm_node_12114296243,,9.786,False,False,False,NO_MAPPED_BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0586,Solankuruni,VILLAGE,Rural,9.80983832303231,78.12103192760429,osm_node_12114296243,,3.216,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0587,Eliyarpatti,VILLAGE,Rural,9.790438011515208,78.09643534893196,osm_node_12069133741,,0.799,True,True,True,NEAR_BUS_STOP_<=1KM,OSM + Survey of India/Census geographic processing
+L0588,Nedumadurai,VILLAGE,Rural,9.794052699160826,78.08069932197465,osm_node_12069133741,,1.514,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0589,Kombadi,VILLAGE,Rural,9.797670609878065,78.06707378326186,osm_node_12069133741,,2.965,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0590,Othaialangulam,VILLAGE,Rural,9.80162275832732,78.0544281115468,osm_node_12069133741,,4.377,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0591,Periya Koodakoil,VILLAGE,Rural,9.775016626109526,78.07541741285343,osm_node_12069133741,,3.212,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0592,Paraippathi,VILLAGE,Rural,9.76499017137943,78.09430167750133,osm_node_12069133741,,3.588,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0593,Nallur,VILLAGE,Rural,9.782588077359,78.12636024410779,osm_node_12069133741,,3.89,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0594,Nedungulam,VILLAGE,Rural,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0595,Madurai (M Corp.),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0596,Thirunagar (TP),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0597,Avaniapuram (M),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0598,Thiruparankundram (M + OG),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0599,Thiruparankundram (M),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0600,Harveypatti (TP),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0601,Nagamalaipudukottai (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0602,Karadipatti (CT),TOWN,Urban,9.928894414953612,78.02718338602538,osm_node_12550799822,மாவு மில் பேருந்து நிறுத்தம்,1.481,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0603,Vilacheri (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0604,Iravadanallur (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0605,Viraganur (CT),TOWN,Urban,9.897084776711129,78.16917626990858,osm_node_4603530690,,2.669,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0606,Chinna Anuppanadi (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing
+L0607,Thanakkankulam (CT),TOWN,Urban,9.89122991673975,78.03988839435158,osm_node_763658931,Thirunagar 5th Stop,1.555,False,True,True,BUS_STOP_WITHIN_2KM,OSM + Survey of India/Census geographic processing
+L0608,Silaiman (CT),TOWN,Urban,9.878731132424788,78.1734503017349,osm_node_519011166,Anupanadi Bus Stop,4.2,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0609,Samanatham (CT),TOWN,Urban,9.868723008098556,78.14149376589181,osm_node_13447808745,MMC Colony Bus Stop,3.793,False,False,True,BUS_STOP_WITHIN_5KM,OSM + Survey of India/Census geographic processing
+L0610,Nilaiyur  (I Bit) (CT),TOWN,Urban,,,,,,False,False,False,COORDINATE_UNAVAILABLE,OSM + Survey of India/Census geographic processing

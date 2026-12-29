@@ -1,0 +1,2 @@
+rank,travel_time_min,fare,waiting_time_min,transfers,in_vehicle_distance_km,route_ids,candidate_id,from_location,to_location,preference,path,walking_distance_km,score,scoring_mode
+1,95.0,,,0,46.12,TNSTC-USI-01,CAND-01,Madurai,Usilampatti,Fewest Transfers,Madurai → Usilampatti,,1.0,Fewest Transfers
