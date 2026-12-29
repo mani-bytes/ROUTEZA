@@ -1,3 +1,4 @@
+import json
 import os
 from pathlib import Path
 from typing import List
@@ -29,6 +30,27 @@ load_env_file(BACKEND_DIR / ".env")
 load_env_file(BACKEND_DIR.parent / ".env")
 
 
+def _parse_cors_origins() -> List[str]:
+    default_origins = [
+        "http://localhost:3000",
+        "http://localhost:5173",
+        "http://127.0.0.1:3000",
+        "http://127.0.0.1:5173",
+    ]
+    raw = os.getenv("CORS_ORIGINS", "").strip()
+    if not raw:
+        return default_origins
+    try:
+        parsed = json.loads(raw)
+        if isinstance(parsed, list):
+            extra = [str(o).strip().rstrip("/") for o in parsed if str(o).strip()]
+            return list(dict.fromkeys(default_origins + extra))
+    except Exception:
+        pass
+    extra = [o.strip().rstrip("/") for o in raw.split(",") if o.strip()]
+    return list(dict.fromkeys(default_origins + extra))
+
+
 class Settings:
     """Application settings and configuration parameters."""
     
@@ -45,12 +67,7 @@ class Settings:
     
     DATA_DIR: Path = Path(os.getenv("DATA_DIR", DEFAULT_DATA_DIR))
     
-    CORS_ORIGINS: List[str] = [
-        "http://localhost:3000",
-        "http://localhost:5173",
-        "http://127.0.0.1:3000",
-        "http://127.0.0.1:5173",
-    ]
+    CORS_ORIGINS: List[str] = _parse_cors_origins()
     
     # Graph routing configuration
     MAX_HOPS: int = 8
